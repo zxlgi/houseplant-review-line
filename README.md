@@ -10,12 +10,13 @@ only colleague who has watched you all year without once looking away.
 
 A plant is an unusually fair reviewer. It remembers the good work
 first — the pot carried across the room as the seasons turned, the
-light chased on its behalf, week after week. That earns the opening
-rating honestly. But it also keeps the other ledger. Every repot
-arrived dressed as a promotion: bigger pot, fresh soil, a speech
-about growth. Meanwhile the roots, who never got consulted, were
-quietly requesting a transfer. Real performance reviews hide the
-verdict in the development area, so this one does too.
+light chased on its behalf, week after week — and that earns the
+opening rating honestly. But it also keeps the other ledger. Every
+repot arrived dressed as a promotion: a bigger pot, fresh soil, a
+small speech about growth. Meanwhile the roots, who were never
+consulted, were quietly requesting a transfer. Real performance
+reviews bury the verdict in the development area, so this one does
+too.
 
 ## The line
 
